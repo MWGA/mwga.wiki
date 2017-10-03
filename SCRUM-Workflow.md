@@ -36,4 +36,4 @@ Task was accepted, all test are passed, code is merged into master branch.
 After sprint ends all done tasks are moved here.
 
 ![](https://imgur.com/G0UY6xx.jpg)
-
+Edit this image here: https://drive.google.com/file/d/0B_iPwZP9kPCCakRiMkduZm4xLUE/view?usp=sharing
