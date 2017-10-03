@@ -1,3 +1,5 @@
+Generally follow the official ZebHub guide https://www.zenhub.com/guides/setup-my-zenhub-boards
+
 ## Sprint start
 1. Iterate over new stories, analyze them and move them to backlog, icebox(very low prio) or close it (issue is not relevant).
 1. Analyze Icebox, perhaps some stories have now higher prio, or we have a lack of stories in Backlog. Move relevant stories to 
@@ -32,6 +34,5 @@ Task was accepted, all test are passed, code is merged into master branch.
 After sprint ends all done tasks are moved here.
 
 ![](https://imgur.com/G0UY6xx.jpg)
-
 
 
