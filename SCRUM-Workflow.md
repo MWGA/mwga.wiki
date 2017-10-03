@@ -1,4 +1,10 @@
-Piplines:
+## Sprint start
+1. Iterate over new stories, analyze them and move them to backlog, icebox(very low prio) or close it (issue is not relevant).
+1. Analyze Icebox, perhaps some stories have now higher prio, or we have a lack of stories in Backlog. Move relevant stories to 
+1. 
+
+## During sprint
+## Sprint start
 
 ### New Issue
 Contains unassigned, not estimated, tasks
@@ -24,3 +30,8 @@ Task was accepted, all test are passed, code is merged into master branch.
 
 ### Closed
 After sprint ends all done tasks are moved here.
+
+![](https://imgur.com/G0UY6xx.jpg)
+
+
+
