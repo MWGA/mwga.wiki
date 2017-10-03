@@ -1,4 +1,6 @@
-Generally follow the official ZebHub guide https://www.zenhub.com/guides/setup-my-zenhub-boards
+# Generally follow the official ZebHub guides 
+* https://www.zenhub.com/guides/setup-my-zenhub-boards
+* https://www.zenhub.com/guides/setup-my-zenhub-boards#refining-your-product-backlog
 
 ## Sprint start
 1. Iterate over new stories, analyze them and move them to backlog, icebox(very low prio) or close it (issue is not relevant).
@@ -34,5 +36,4 @@ Task was accepted, all test are passed, code is merged into master branch.
 After sprint ends all done tasks are moved here.
 
 ![](https://imgur.com/G0UY6xx.jpg)
-
 
