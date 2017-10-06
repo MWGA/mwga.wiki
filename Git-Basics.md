@@ -24,4 +24,4 @@ Switched to a new branch 'test'
 # git push
 ```
 
-Go to GitHub site and create a pull request, place the issue into **Review/QA pipeline**
+When you think issue is ready, go to GitHub site and create a pull request, place the issue into **Review/QA pipeline**
