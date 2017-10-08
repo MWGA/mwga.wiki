@@ -19,8 +19,16 @@ Switched to a new branch 'test'
 
 ... DO YOUR WORK - COMMIT CHANGES ... 
 (as many as you like)
+```
 
+### Example commit:
+```
 # git add .
+# git commit -m "change font color for h1"
+```
+
+### Example Push:
+```
 # git push
 ```
 
