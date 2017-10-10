@@ -2,10 +2,20 @@
 * https://www.zenhub.com/guides/setup-my-zenhub-boards
 * https://www.zenhub.com/guides/setup-my-zenhub-boards#refining-your-product-backlog
 
+## Estimation
+https://www.pointingpoker.com
+
+Min = 1, Max = 40
+```
+<= 10 = for one person
+>  10 = break down
+```
+
 ## Sprint start
 1. Iterate over new stories, analyze them and move them to backlog, icebox(very low prio) or close it (issue is not relevant).
-1. Analyze Icebox, perhaps some stories have now higher prio, or we have a lack of stories in Backlog. Move relevant stories to 
-1. 
+1. Analyze Icebox, perhaps some stories have now higher prio, or we have a lack of stories in Backlog. Move relevant stories to Backlog
+1. Estimate tasks
+1. Move them to Spring backlog
 
 ## During sprint
 ## Sprint start
