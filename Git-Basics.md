@@ -41,4 +41,10 @@ Switched to a new branch 'test'
 # git push
 ```
 
+### rollback a github repository to a specific commit
+```
+# git reset --hard <old-commit-id>
+# git push -f <remote-name> <branch-name>
+```
+
 When you think issue is ready, go to GitHub site and create a pull request, place the issue into **Review/QA pipeline**
