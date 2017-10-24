@@ -18,7 +18,7 @@ keby chcel niekto sputit server s konzolu tak v adresary ```/home/floodlight/flo
 
 ## Eclipse
 Eclipse je ulozeny na ceste ```/home/floodlight/eclipse``` a je mozne ho spustit z tohto adresara pomocou prikazu ```./eclipse```<br>
-workspace sa nachadza na ceste ```/home/floodlight/workspace```
+workspace sa nachadza na ceste ```/home/floodlight/workspace```<br>
 z eclipse je taktiez mozne spustit server<br>
 Main trieda je ```net.floodlightcontroller.core.Main```
 
