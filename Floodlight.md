@@ -10,7 +10,7 @@
 ## Virtual Machine
 * meno: ```floodlight```
 * heslo: ```floodlight```
-* link na nasu virtualnu masinku: ```https://mega.nz/#F!YyJnnIRK!7YlUEyMpqUHRpnQtbyB1hg``` pod menom ```flood_mwga.ova```
+* link na nasu virtualnu masinku: https://mega.nz/#F!YyJnnIRK!7YlUEyMpqUHRpnQtbyB1hg pod menom ```flood_mwga.ova```
 
 ## Floodlight
 floodlight je ulozeny na ceste ```/home/floodlight/floodlight```<br>
