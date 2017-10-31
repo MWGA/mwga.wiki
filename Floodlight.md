@@ -14,7 +14,8 @@
 
 ## Floodlight
 floodlight je ulozeny na ceste ```/home/floodlight/floodlight```<br>
-keby chcel niekto sputit server s konzolu tak v adresary ```/home/floodlight/floodlight``` je treba zadat prikaz ```java -jar target/floodlight.jar```
+keby chcel niekto sputit server s konzolu tak v adresary ```/home/floodlight/floodlight``` je treba zadat prikaz ```java -jar target/floodlight.jar``` <br> ak neexistuje .jar file treba spustit build prikazom ```ant```
+
 
 ## Eclipse
 Eclipse je ulozeny na ceste ```/home/floodlight/eclipse``` a je mozne ho spustit z tohto adresara pomocou prikazu ```./eclipse```<br>
