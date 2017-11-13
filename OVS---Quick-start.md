@@ -1,4 +1,4 @@
-
+Good into video: https://www.youtube.com/watch?v=rYW7kQRyUvA
 
 ```
 vagrant up centos-7
