@@ -45,3 +45,9 @@ OVS comes with different components:
 yum -y install epel-release
 yum -y install wireless-tools
 ```
+### Log levels & debug
+```
+ovs-appctl vlog/list
+ovs-appctl vlog/set ANY:file:dbg
+```
+Default log files: `/usr/local/var/log/openvswitch`
