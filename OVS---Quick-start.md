@@ -13,7 +13,19 @@ make
 make install
 
 export PATH=$PATH:/usr/local/share/openvswitch/scripts
-ovs-ctl start
+ovs-ctl start     # this should start the necessary services, like this:
+```
+```
+[root@localhost utilities]# ./ovs-ctl start
+/usr/local/etc/openvswitch/conf.db does not exist ... (warning).
+Creating empty database /usr/local/etc/openvswitch/conf.db [  OK  ]
+Starting ovsdb-server                                      [  OK  ]
+system ID not configured, please use --system-id ... failed!
+Configuring Open vSwitch system IDs                        [  OK  ]
+Inserting openvswitch module                               [  OK  ]
+Starting ovs-vswitchd                                      [  OK  ]
+Enabling remote OVSDB managers                             [  OK  ]
+
 ```
 
 More details: https://github.com/MWGA/ovs/blob/master/Documentation/intro/install/general.rst
