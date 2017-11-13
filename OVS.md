@@ -71,25 +71,32 @@ Now the OVS components are running.
       +---------------------------------------------------------------+
 
 ```
-
-More details: https://github.com/MWGA/ovs/blob/master/Documentation/intro/install/general.rst
-
-
-
-### Install iwconfig
 ```
-yum -y install epel-release
-yum -y install wireless-tools
+ovs-vsctl add-br mybridge
+ifconfig mybridge up
+ovs-vsctl add-port mybridge eth0      # this will drop ssh connnection to VM!
+ifconfig eth0 0
+dhcient mybridge                      # at this point ping google.com should work!
+route -n                              # only to verify 
 ```
-### Log levels & debug
+
+
+### OVS Log levels & debug
 ```
 ovs-appctl vlog/list
 ovs-appctl vlog/set ANY:file:dbg
 ```
 Default log files: `/usr/local/var/log/openvswitch`
 
-Good into videos & sources: 
+### Install iwconfig (like ifconfig for wifi)
+```
+yum -y install epel-release
+yum -y install wireless-tools
+```
+### References: 
 - [Introduction to Open vSwitch (OVS)][1]
+- [Open vSwitch on Linux, FreeBSD and NetBSD][2] 
 - https://www.usenix.org/node/188961
 
 [1]: https://www.youtube.com/watch?v=rYW7kQRyUvA
+[2]: http://docs.openvswitch.org/en/latest/intro/install/general/
