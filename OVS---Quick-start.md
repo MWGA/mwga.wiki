@@ -27,3 +27,9 @@ OVS comes with different components:
 - **ovs-appctl**, a utility that sends commands to running Open vSwitch daemons.
 - **ovs-ofctl**, a utility for querying and controlling OpenFlow switches and controllers.
 - **ovs-pki**, a utility for creating and managing the public-key infrastructure
+
+### Install iwconfig
+```
+yum -y install epel-release
+yum -y install wireless-tools
+```
