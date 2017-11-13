@@ -43,7 +43,7 @@ Inserting openvswitch module                               [  OK  ]
 Starting ovs-vswitchd                                      [  OK  ]
 Enabling remote OVSDB managers                             [  OK  ]
 ```
-Now the OVS components are running.
+Now the OVS components are running. You can interact with them using: `ovs-vsctl` or `ovs-appctl` or others...
 
 ### Using OVS as a gateway for VM (as described [here][1])
 ```
