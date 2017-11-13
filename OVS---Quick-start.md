@@ -1,4 +1,5 @@
 Good into video: https://www.youtube.com/watch?v=rYW7kQRyUvA
+https://www.usenix.org/node/188961
 
 ```
 vagrant up centos-7
