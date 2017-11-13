@@ -24,3 +24,5 @@ OVS comes with different components:
 - Scripts and specs for building RPMs for Citrix XenServer and Red Hat Enterprise Linux. The XenServer RPMs allow Open vSwitch to be installed on a Citrix XenServer host as a drop-in replacement for its switch, with additional functionality.
 - **ovs-vsctl**, a utility for querying and updating the configuration of ovs-vswitchd.
 - **ovs-appctl**, a utility that sends commands to running Open vSwitch daemons.
+- **ovs-ofctl**, a utility for querying and controlling OpenFlow switches and controllers.
+- **ovs-pki**, a utility for creating and managing the public-key infrastructure
