@@ -1,6 +1,6 @@
 # WiFi interface Monitor mode Tutorial
 
-_NOTE: Works only on Linux. Not MS Windows!_
+_NOTE: Works only on Linux/OSX. Not MS Windows!_
 
 1. Connect Wifi adapter.
 2. Start console -> `ifconfig -a` to see, if interface is connected.
