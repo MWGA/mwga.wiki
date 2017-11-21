@@ -99,6 +99,7 @@ yum -y install wireless-tools
 - [Open vSwitch Deep Dive The Virtual Switch for OpenStack][3]
 - [OVS man pages][4]
 - https://www.usenix.org/node/188961
+- https://gist.github.com/olegslavkin/af989e7a850eb67fa779
 
 [1]: https://www.youtube.com/watch?v=rYW7kQRyUvA
 [2]: http://docs.openvswitch.org/en/latest/intro/install/general/
