@@ -80,7 +80,16 @@ dhcient mybridge                      # at this point ping google.com should wor
 route -n                              # only to verify 
 ```
 
+```
+ifconfig wlx004f81048a95 down
+iwconfig wlx004f81048a95 mode monitor
+ifconfig wlx004f81048a95 up
 
+ovs-vsctl add-br mybridge
+ifconfig mybridge up
+ovs-vsctl add-port mybridge wlx004f81048a95
+ 
+```
 ### OVS Log levels & debug
 ```
 ovs-appctl vlog/list
