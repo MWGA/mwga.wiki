@@ -9,20 +9,29 @@
 - **ovs-pki**, a utility for creating and managing the public-key infrastructure
 
 ### Basic Install
+Ubuntu dependencies:
 ```
-vagrant up centos-7
-vagrant ssh centos-7
-
-cd /vagrant
-git pull
-./boot.sh
+sudo apt-get install -y git automake autoconf gcc uml-utilities libtool libssl-dev libcap-ng-dev
+curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+sudo python get-pip.py
+sudo pip install six
+```
+Install:
+```
+git clone https://github.com/MWGA/ovs
+cd ovs
 ./configure
-make
-make install           # not needed, you can still use the binaries in /root/build
+make -j4      # -j4 means use 4 CPU cores to compile -> its quicker
+sudo make install
 ```
 
-OVS is compiled into `/root/build` by default. Using scripts in `/root/build/utilities` should be OK.
-To use the scripts get into dir: `cd /root/build/utilities` and then `./` the desired executable.
+Installed directories:
+```
+cd /usr/local/share/openvswitch/scripts
+cd /usr/local/bin/
+```
+
+
 ___
 Or include ovs binaries in your PATH, hence add this to `.bashrc`
 ```
