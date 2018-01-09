@@ -101,6 +101,7 @@ ovs-vsctl add-port mybridge wlx004f81048a95
 ```
 ### OVS Log levels & debug
 ```
+ls /usr/local/var/log/openvswitch      # from: ovs-ctl --help
 ovs-appctl vlog/list
 ovs-appctl vlog/set ANY:file:dbg
 ```
