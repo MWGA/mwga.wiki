@@ -11,6 +11,7 @@ datapath/vport.c : 481    ovs_vport_receive
 datapath/linux/compat/skbuff-openvswitch.c:293     rpl_skb_scrub_packet
 lib/netdev-provider.h : ~150
 lib/netdev.c: 641 - skusit ci po pridany wlan0 nevrati error
+lib/netdev.c: 360 - int netdev_open
 
 ```
 
