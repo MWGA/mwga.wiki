@@ -99,6 +99,11 @@ ifconfig mybridge up
 ovs-vsctl add-port mybridge wlx004f81048a95
  
 ```
+Perform restart, with configuration wipe:
+```
+ovs-ctl stop; rm /usr/local/etc/openvswitch/conf.db; ovs-ctl start;
+```
+
 ### OVS Log levels & debug
 ```
 ls /usr/local/var/log/openvswitch      # from: ovs-ctl --help
