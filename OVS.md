@@ -134,9 +134,11 @@ Just re-plug the wifi adapter, or try different USB port.
 - https://www.usenix.org/node/188961
 - https://gist.github.com/olegslavkin/af989e7a850eb67fa779
 - [Porting Open vSwitch to New Software or Hardware][5]
+- [Software-Defined Wi-Fi Networks with Wireless Isolation][6]
 
 [1]: https://www.youtube.com/watch?v=rYW7kQRyUvA
 [2]: http://docs.openvswitch.org/en/latest/intro/install/general/
 [3]: https://www.youtube.com/watch?v=x-F9bDRxjAM
 [4]: http://openvswitch.org/support/dist-docs/
 [5]: http://docs.openvswitch.org/en/latest/topics/porting/
+[6]: https://wiki.helsinki.fi/display/WiFiSDN/Software-Defined+Wi-Fi+Networks+with+Wireless+Isolation
