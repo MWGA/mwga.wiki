@@ -16,3 +16,6 @@ lib/netdev.c: 641 - skusit ci po pridany wlan0 nevrati error
 ```
 
 http://docs.openvswitch.org/en/latest/topics/porting/
+
+Odin agent src:
+https://github.com/lalithsuresh/odin-agent/blob/e15712e2cd14ad857ee30124372b04dcacfefbfc/src/odinagent.cc#L383
