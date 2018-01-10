@@ -117,6 +117,15 @@ Default log files: `/usr/local/var/log/openvswitch`
 yum -y install epel-release
 yum -y install wireless-tools
 ```
+---
+### Useful stuff:
+If you get error like this in log file (tail -f /usr/local/var/log/openvswitch/ovs-vswitchd.log)
+```
+2018-01-10T11:10:25.504Z|00031|dpif|WARN|system@ovs-system: failed to add wlx004f81048a95 as port: Invalid argument
+2018-01-10T11:10:25.504Z|00032|bridge|WARN|could not add network device wlx004f81048a95 to ofproto (Invalid argument)
+```
+Just re-plug the wifi adapter, or try different USB port.
+
 ### References: 
 - [Introduction to Open vSwitch (OVS)][1]
 - [Open vSwitch on Linux, FreeBSD and NetBSD][2] 
