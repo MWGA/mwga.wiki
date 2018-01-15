@@ -26,7 +26,7 @@ Main trieda je ```net.floodlightcontroller.core.Main```
 ## Wireshark
 keby niekto potreboval je tu nainstalovany aj wireshark, staci ho spustit prikazom z konzoly ```wireshark```
 
-## Custom messages
+## OpenFlow custom messages
 * vlastna custom message = Experimenter OpenFlow message. Schema spravy 
 [OpenFlow 1.4 Experimenter](http://flowgrammable.org/sdn/openflow/message-layer/vendorexperiment/#tab_ofp_1_4)
 * [tutorial](https://floodlight.atlassian.net/wiki/spaces/floodlightcontroller/pages/22380593/How+to+Add+an+OpenFlow+Experimenter+Extension#HowtoAddanOpenFlowExperimenterExtension-AddinganExperimenterExtension)
