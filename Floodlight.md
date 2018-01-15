@@ -31,6 +31,6 @@ keby niekto potreboval je tu nainstalovany aj wireshark, staci ho spustit prikaz
 [OpenFlow 1.4 Experimenter](http://flowgrammable.org/sdn/openflow/message-layer/vendorexperiment/#tab_ofp_1_4).
 * [tutorial](https://floodlight.atlassian.net/wiki/spaces/floodlightcontroller/pages/22380593/How+to+Add+an+OpenFlow+Experimenter+Extension#HowtoAddanOpenFlowExperimenterExtension-AddinganExperimenterExtension)
 implementacie custom openflow message vo Floodlighte
-* floodlight pouziva [OpenFlowJ-Loxi](https://github.com/floodlight/loxigen/wiki/OpenFlowJ-Loxi) kniznicu 
+* Floodlight na vytvorenie vlastnych open flow sprav pouziva [OpenFlowJ-Loxi](https://github.com/floodlight/loxigen/wiki/OpenFlowJ-Loxi) kniznicu 
 
 
