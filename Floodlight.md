@@ -29,8 +29,7 @@ keby niekto potreboval je tu nainstalovany aj wireshark, staci ho spustit prikaz
 ## Custom messages
 * vlastna custom message = Experimenter OpenFlow message. Schema spravy 
 [OpenFlow 1.4 Experimenter](http://flowgrammable.org/sdn/openflow/message-layer/vendorexperiment/#tab_ofp_1_4).
-* Strucny 
-[tutorial](https://floodlight.atlassian.net/wiki/spaces/floodlightcontroller/pages/22380593/How+to+Add+an+OpenFlow+Experimenter+Extension#HowtoAddanOpenFlowExperimenterExtension-AddinganExperimenterExtension)
+* [tutorial (https://floodlight.atlassian.net/wiki/spaces/floodlightcontroller/pages/22380593/How+to+Add+an+OpenFlow+Experimenter+Extension#HowtoAddanOpenFlowExperimenterExtension-AddinganExperimenterExtension)
 implementacie custom openflow message vo Floodlighte. Floodlight pouziva OpenFlowJ-Loxi kniznice.
 
 
