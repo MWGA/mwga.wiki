@@ -1,8 +1,8 @@
 Struktura
-* IP adresa (IP adresa stanice)
-* MAC adresa (MAC adresa stanice)
-* BSSID (MAC adresa access pointu)
-* SSID (Nazov siete, zdruzuje viac BSSID)
+* IP adresa (IP adresa stanice) - _int_
+* MAC adresa (MAC adresa stanice) - _byte array_
+* BSSID (MAC adresa access pointu) - _byte array_
+* SSID (Nazov siete, zdruzuje viac BSSID) - `string`
 * WTP (iba pre controller - aby sa vedelo ktoremu AP tento LVAP patri)
 
 Tato struktura by mala byt dostupna pre wifi-interface a OVS.
