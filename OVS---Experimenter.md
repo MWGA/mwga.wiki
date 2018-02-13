@@ -1,5 +1,7 @@
 ### Z DP - Kristian Kostal
 
+material: https://github.com/openvswitch/ovs/blob/c431227e33503421d3412bd33415750b6010730d/Documentation/faq/contributing.rst
+
 1.1.1      Pridanie experimenter rozšírení do open vSwitch
 
 Pri pridávaní OpenFlow experimenter správ do agenta je potrebné zadefinovať tieto nové správy enum ofpraw a enum ofptype v lib/ofp-msgs.h podľa existujúceho vzoru. Môžeme sa pozrieť na takéto zadefinovanie v Tabuľka 7. Aj komentár je presne daná štruktúra. Táto konkrétna správa hovorí: definujem novú správu typu ONFT: Open Networking Foundation extension message (je to typ OFPT_VENDOR = 4 popísaný v návrhu), ktorá má platiť pre protokol OpenFlow verzie 1.3 a vyššie, ID tejto správy bude 100 a za tradičnou štruktúrou hlavičky OpenFlow bude nasledovať 8 bitová časť uint. Potom znova skompilujeme open vSwitch a opravíme všetky nové upozornenia a implementujeme podľa potreby nové funkcie pre novú správu. Ďalej treba pridať správu o rozšírení experimentera pre výrobcu, ktorý zatiaľ nemá žiadne vlastné správy. To je náš prípad, kedy sme si zadefinovali nové správy a aj novú štruktúru, kde do inwifi method zabaľujeme všetky riadiace Odin-inwifi správy. Upravíme build-aux/extract-ofp-msgs , kde podľa tam viditeľnej štruktúry pridáme správu.
