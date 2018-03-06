@@ -32,11 +32,11 @@
 | context |            | MAC_STA = 6B    | -> WTP         | However, the IP address may   |
 |         |            | IP_STA = 4B     |                | or may not be known depending |
 |         |            | SSID_length= 1B |                | on whether it is the initial  |
-|         |            | SSID = Variable |                | addition of the VAP context or|
-|         |            | Length          |                | the transition of the station |
-|         |            |                 |                | to other WTPs. When first     |
-|         |            |                 |                | added, the IP address has a   |
-|         |            |                 |                | zero value.                   |
+|         |            | SSID = Variable |                | addition of the VAP context   |
+|         |            | Length          |                | or the transition of the      |
+|         |            |                 |                | station to other WTPs. When   |
+|         |            |                 |                | first added, the IP address   |
+|         |            |                 |                |            has a zero value.  |
 +---------+------------+-----------------+----------------+-------------------------------+
 ```
 ```
