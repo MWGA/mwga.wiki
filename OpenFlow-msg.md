@@ -27,21 +27,17 @@
 +-----------+------------+------------------+------------+--------------------+
 ```
 ```
-+---------+------------+-----------------+----------------+------------------------------+
-| Add VAP | 0x00000004 | BSSID = 6B      | SDN controller | |
-| context |            | MAC_STA = 6B    | -> WTP         | |
-|         |            | IP_STA = 4B     |                | |
-|         |            | SSID_length= 1B |                | |
-|         |            | SSID = Variable |                | |
-|         |            | Length          |                | |
-|         |            |                 |                | |
-|         |            |                 |                | |
-|         |            |                 |                | |
-|         |            |                 |                | |
-+---------+------------+-----------------+----------------+------------------------------+
++---------+------------+-----------------+----------------+-----------------------------+
+| Add VAP | 0x00000004 | BSSID = 6B      | SDN controller | Adding a VAP context to WTP.|
+| context |            | MAC_STA = 6B    | -> WTP         | The IP address may not be   |
+|         |            | IP_STA = 4B     |                | known depending on whether  |
+|         |            | SSID_length= 1B |                | it is primarily to add a VAP|
+|         |            | SSID = Variable |                | context or to move a station|
+|         |            | Length          |                | to another WTP. When first  |
+|         |            |                 |                | added, the  IP address has  |
+|         |            |                 |                | a zero value.               |
++---------+------------+-----------------+----------------+-----------------------------+
 ```
-Adding a VAP context to WTP. The IP address may not be known depending on whether it is primarily to add a VAP context or to move a station to another WTP. When first added, the IP address has a zero value.
-
 ```
 +------------+------------+---------------+----------------+------------------+
 | Remove VAP | 0x00000005 |  BSSID = 6B   | SDN controller | Removing the VAP |
