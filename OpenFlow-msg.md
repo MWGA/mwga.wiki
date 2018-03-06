@@ -1,19 +1,16 @@
 # Structure of OpenFlow Experimenter messages
 ```
-+--------------+-------------------+--------------+------------------+-------------+
-|              |                   |              |                  |             |
-|              |                   |              |                  |             |
-| Message name | Experimenter type |   Payload    | The direction of | Description |
-|              |  – ID meg type    | - parameters |    sending the   |             |
-|              |                   |              |        report    |             |
-+--------------+-------------------+--------------+------------------+-------------+
++---------+-------------------+------------+--------------------+-------------+
+| Message | Experimenter type | Payload    | The direction of   | Description |
+| name    | – ID meg type     | parameters | sending the report |             |
++---------+-------------------+------------+--------------------+-------------+
 ```
 ```
-+-------------+------------+------------------+------------------+-----------------+
-|             |            | Channel = 1B     | SDN controller-> |                 |
-|Configuration| 0x00000000 | Length_SSID = 1B | WTP              | Configure       |
-|  message    |            | SSID = ??B       |                  | settings to WTP |
-+-------------+------------+------------------+------------------+-----------------+
++---------------+------------+------------------+------------------+-----------------+
+| Configuration | 0x00000000 | Channel = 1B     | SDN controller-> | Configure       |
+| message       |            | Length_SSID = 1B | WTP              | settings to WTP |
+|               |            | SSID = ??B       |                  |                 |
++-------------+--------------+------------------+------------------+-----------------+
 ```
 ```
 +-----------+------------+--------------+------------+---------------------+
