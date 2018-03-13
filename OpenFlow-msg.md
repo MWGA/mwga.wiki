@@ -44,3 +44,104 @@
 | context    |            |  MAC_STA = 6B | -> WTP         | context from WTP |
 +------------+------------+---------------+----------------+------------------+
 ```
+# Loxigen OpenFlow experimenter messages 
+
+### Add Vap Context msg
+
+#version 5 
+
+struct of_add_vap_context_msg : of_mwga_header {
+    uint8_t version;
+    uint8_t type == 4;
+    uint16_t length;
+    uint32_t xid;
+    uint32_t experimenter == 0x0005;
+    uint32_t subtype == 4;
+    uint64_t BSSID;
+    uint64_t MAC_STA;
+    uint32_t IP_STA;
+    uint8_t Length_SSID;
+    uint128_t SSID;
+};
+
+### Association Information msg
+
+#version 5
+
+struct of_association_information_msg : of_mwga_header {
+    uint8_t version;
+    uint8_t type == 4;
+    uint16_t length;
+    uint32_t xid;
+    uint32_t experimenter == 0x0005;
+    uint32_t subtype == 2;
+    uint64_t MAC_STA;
+    uint16_t STATUS_CODE;
+};
+
+### Configuration msg
+
+#version 5
+
+struct of_configuration_msg : of_mwga_header {
+    uint8_t version;
+    uint8_t type == 4;
+    uint16_t length;
+    uint32_t xid;
+    uint32_t experimenter == 0x0005;
+    uint32_t subtype == 0;
+    uint8_t Channel;
+    uint8_t Length_SSID;
+    uint64_t SSID;
+};
+
+### Probe Information msg
+
+#version 5
+
+struct of_probe_information_msg : of_mwga_header {
+    uint8_t version;
+    uint8_t type == 4;
+    uint16_t length;
+    uint32_t xid;
+    uint32_t experimenter == 0x0005;
+    uint32_t subtype == 1;
+    uint64_t MAC_STA;
+};
+
+### Remove Vap Context msg
+
+#version 5
+
+struct of_remove_vap_context_msg : of_mwga_header {
+    uint8_t version;
+    uint8_t type == 4;
+    uint16_t length;
+    uint32_t xid;
+    uint32_t experimenter == 0x0005;
+    uint32_t subtype == 5;
+    uint64_t BSSID ;
+    uint64_t MAC_STA;
+};
+
+### MWGA header and action struct
+
+#version 5
+
+struct of_mwga_header : of_experimenter {
+    uint8_t version;
+    uint8_t type == 4;
+    uint16_t length;
+    uint32_t xid;
+    uint32_t experimenter == 0x0005;
+    uint32_t subtype == ?;
+};
+
+struct of_action_mwga : of_action_experimenter {
+    uint16_t type == 65535;
+    uint16_t len;
+    uint32_t experimenter == 0x0005;
+    uint16_t subtype == ?;
+    pad(20);
+
+};
