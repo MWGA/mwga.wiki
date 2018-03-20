@@ -33,8 +33,8 @@ cd /usr/local/bin/
 ```
 
 ### Installing custom OVS in mininet VM
+https://github.com/mininet/mininet/wiki/Installing-new-version-of-Open-vSwitch
 ```
-
 apt-get remove openvswitch-common openvswitch-datapath-dkms openvswitch-controller openvswitch-pki openvswitch-switch
 git clone https://github.com/MWGA/ovs && cd ovs
 ./boot.sh
