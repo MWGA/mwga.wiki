@@ -31,6 +31,12 @@ Installed directories:
 cd /usr/local/share/openvswitch/scripts
 cd /usr/local/bin/
 ```
+___
+Or include ovs binaries in your PATH, hence add this to `.bashrc`
+```
+export PATH=$PATH:/usr/local/share/openvswitch/scripts
+```
+From now on only binary names will be used. It is assumed that the installation is correct!
 
 ### Installing custom OVS in mininet VM
 https://github.com/mininet/mininet/wiki/Installing-new-version-of-Open-vSwitch
@@ -45,12 +51,7 @@ make modules_install
 rmmod openvswitch
 depmod -a
 ```
-___
-Or include ovs binaries in your PATH, hence add this to `.bashrc`
-```
-export PATH=$PATH:/usr/local/share/openvswitch/scripts
-```
-From now on only binary names will be used. It is assumed that the installation is correct!
+
 ___
 
 ### Running OVS
