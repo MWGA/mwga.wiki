@@ -32,7 +32,19 @@ cd /usr/local/share/openvswitch/scripts
 cd /usr/local/bin/
 ```
 
+### Installing custom OVS in mininet VM
+```
 
+apt-get remove openvswitch-common openvswitch-datapath-dkms openvswitch-controller openvswitch-pki openvswitch-switch
+git clone https://github.com/MWGA/ovs && cd ovs
+./boot.sh
+./configure --prefix=/usr --with-linux=/lib/modules/`uname -r`/build
+make -j2
+make install
+make modules_install
+rmmod openvswitch
+depmod -a
+```
 ___
 Or include ovs binaries in your PATH, hence add this to `.bashrc`
 ```
