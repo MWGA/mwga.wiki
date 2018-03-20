@@ -3,6 +3,8 @@
 * official page: http://www.projectfloodlight.org
 * github: https://github.com/floodlight/floodlight
 * velmi dobra dokumentacia : https://floodlight.atlassian.net/wiki/spaces/floodlightcontroller/overview
+## Example how to add floodlight flow
+* url: https://floodlight.atlassian.net/wiki/spaces/floodlightcontroller/pages/1343518/Static+Entry+Pusher+API
 
 ## GUI access: 
 * url: http://<controller-ip>:8080/ui/index.html
