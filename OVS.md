@@ -20,6 +20,7 @@ Install:
 ```
 git clone https://github.com/MWGA/ovs
 cd ovs
+./boot.sh
 ./configure
 make -j4      # -j4 means use 4 CPU cores to compile -> its quicker
 sudo make install
