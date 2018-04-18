@@ -1,3 +1,57 @@
+# REST API SPECS for Spark
+
+### `POST /lvap`
+```json
+{
+  "mac": "11:11:11:11:11:11"
+}
+```
+Returns 200 OK
+```json
+{
+  "mac": "11:11:11:11:11:11",
+  "bssid": "<new generated bssid>",
+  "ssid": <>,
+  "ip": "",
+  "wtp": ""
+}
+```
+
+### `PUT /lvap`
+```json
+{
+  "mac": "11:11:11:11:11:11",
+  "ip": "<ip to add>"
+}
+```
+Return 200 OK
+
+### `DELETE /lvap`
+```json
+{
+  "mac": "11:11:11:11:11:11"
+}
+```
+Return 200 OK
+
+### `POST /stats`
+```json
+{
+  "stats":[ 
+    {
+     "mac": "11:11:11:11:11:11",
+     "signal": "<signal>"
+    }, 
+    {
+     "mac": "22:22:22:22:22:22",
+     "signal": "<signal>"
+    }
+  ]
+}
+```
+
+---
+
 # Structure of OpenFlow Experimenter messages
 ```
 +---------+-------------------+------------+--------------------+-------------+
