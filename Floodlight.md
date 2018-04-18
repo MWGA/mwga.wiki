@@ -9,14 +9,37 @@
 ## GUI access: 
 * url: http://<controller-ip>:8080/ui/index.html
 
+## How to build
+```bash
+> git clone https://github.com/MWGA/floodlight
+> cd floodlight
+
+# without tests
+> mvn -Dmaven.test.skip=true install 
+
+# Run
+> java -jar target/floodlight.jar
+```
+
+
+Verify: 
+```bash
+> sudo lsof -PiTCP -sTCP:LISTEN
+# you shoud see something like:
+java    9953 root   12u  IPv4 2223400      0t0  TCP *:4567 (LISTEN)  <- this is default spark port
+java    9953 root   42u  IPv4 2223413      0t0  TCP *:6642 (LISTEN)
+java    9953 root   94u  IPv4 2223431      0t0  TCP *:6653 (LISTEN)
+java    9953 root  147u  IPv4 2223072      0t0  TCP *:4242 (LISTEN)
+java    9953 root  154u  IPv4 2224246      0t0  TCP *:8080 (LISTEN)
+
+> curl http://localhost:4567/hello
+Hello World
+
+```
 ## Virtual Machine
 * meno: ```floodlight```
 * heslo: ```floodlight```
 * link na nasu virtualnu masinku: https://mega.nz/#F!YyJnnIRK!7YlUEyMpqUHRpnQtbyB1hg pod menom ```flood_mwga.ova```
-
-## Floodlight
-floodlight je ulozeny na ceste ```/home/floodlight/floodlight```<br>
-keby chcel niekto sputit server s konzolu tak v adresary ```/home/floodlight/floodlight``` je treba zadat prikaz ```java -jar target/floodlight.jar``` <br> ak neexistuje .jar file treba spustit build prikazom ```ant```
 
 
 ## Eclipse
@@ -66,7 +89,6 @@ struct fiit_custom_experimenter: of_experimenter {
 * openflowj-3.3.0-SNAPSHOT-tests.jar,
 )
 5. priecinky je potrebne skopirovat do floodlight/lib, mali by tam byt uz rovnake baliky ale s verziou 2.0.0 preto je potrebne v projekte zmenit vo floodlighte v pom.xml verziu <artifactId>openflowj</artifactId> na <version>3.3.0-SNAPSHOT</version>
-
 
 
 
