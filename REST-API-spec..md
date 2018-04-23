@@ -1,3 +1,71 @@
+# REST API SPECS for Python LVAP context
+### `POST /lvap`
+```json
+{
+  "ip": "192.168.0.1",
+  "mac": "ff:ff:ff:ff:ff:f2",
+  "bssid": "ff:ff:ff:ff:ff:ff",
+  "ssid": "paradne ssid",
+  "wtp": "myComdsaap"
+}
+```
+Returns 200 OK
+```json
+{
+  "ip": "192.168.0.1",
+  "mac": "ff:ff:ff:ff:ff:f2",
+  "bssid": "ff:ff:ff:ff:ff:ff",
+  "ssid": "paradne ssid",
+  "wtp": "myComdsaap"
+}
+```
+
+### `GET /lvap`
+```json
+{
+}
+```
+Returns 200 OK
+```json
+{
+  "lvap_context": 
+  "{ 
+    'ip':192.168.0.1,
+    'mac': ff:ff:ff:ff:ff:ff,
+    'bssid':ff:ff:ff:ff:ff:ff,
+    'ssid':paradne ssid,
+    'wtp':myComdsaap
+  }",
+  "{ 
+    'ip':192.168.0.1,
+    'mac': ff:ff:ff:ff:ff:f1,
+    'bssid':ff:ff:ff:ff:ff:ff,
+    'ssid':paradne ssid,
+    'wtp':myComdsaap
+  }"
+}
+```
+
+
+### `DELETE /lvap`
+```json
+{
+  "mac": "ff:ff:ff:ff:ff:ff",
+}
+```
+Returns 200 OK
+```json
+{
+  "lvap_context": "{ 
+    'ip':192.168.0.1,
+    'mac': ff:ff:ff:ff:ff:f1,
+    'bssid':ff:ff:ff:ff:ff:ff,
+    'ssid':paradne ssid,
+    'wtp':myComdsaap
+  }"
+}
+```
+
 # REST API SPECS for Spark
 
 ### `POST /lvap`
