@@ -11,7 +11,7 @@ Returns 200 OK
 {
   "mac": "11:11:11:11:11:11",
   "bssid": "<new generated bssid>",
-  "ssid": <>,
+  "ssid": "<ssid?>",
   "ip": "",
   "wtp": ""
 }
